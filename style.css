@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #4da6ff;   /* Blue background */
+    margin: 0;
+    padding: 0;
+}
+
+/* Main container */
+.container {
+    width: 350px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    color: #003366;
+}
+
+/* Form layout */
+form {
+    display: flex;
+    flex-direction: column;   /* Vertical alignment */
+}
+
+/* Labels */
+label {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #003366;
+}
+
+/* Inputs */
+input, select, textarea {
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Gender section */
+.gender {
+    display: flex;
+    flex-direction: column;  /* Vertical radio buttons */
+    margin-top: 5px;
+}
+
+/* Button */
+button {
+    margin-top: 15px;
+    padding: 10px;
+    background: #0066cc;   /* Blue button */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Button hover */
+button:hover {
+    background: #004080;
+}
+
+/* Output section */
+#output {
+    margin-top: 20px;
+    padding: 10px;
+    background: #e6f2ff;
+    border-radius: 8px;
+}
